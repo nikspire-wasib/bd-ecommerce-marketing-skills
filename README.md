@@ -11,10 +11,10 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-006A4E" alt="MIT License"></a>
-  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-F42A41" alt="PRs welcome"></a>
-  <img src="https://img.shields.io/badge/language-Bangla-006A4E" alt="Language: Bangla">
-  <a href="SKILL.md"><img src="https://img.shields.io/badge/Claude_Code-skill-D97757" alt="Claude Code skill"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-18AACD?labelColor=0B1013" alt="MIT License"></a>
+  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-18AACD?labelColor=0B1013" alt="PRs welcome"></a>
+  <img src="https://img.shields.io/badge/language-Bangla-18AACD?labelColor=0B1013" alt="Language: Bangla">
+  <a href="SKILL.md"><img src="https://img.shields.io/badge/Claude_Code-wasib--islam--nik-18AACD?labelColor=0B1013" alt="Claude Code skill"></a>
 </p>
 
 <p align="center">
@@ -108,13 +108,13 @@ AI-কে বললেন, "আমার পারফিউমের জন্�
 **Windows (PowerShell):**
 
 ```powershell
-git clone https://github.com/nikspire-wasib/bd-ecommerce-marketing-skills.git "$HOME\.claude\skills\nik-bd-ecommerce"
+git clone https://github.com/nikspire-wasib/bd-ecommerce-marketing-skills.git "$HOME\.claude\skills\wasib-islam-nik"
 ```
 
 **Mac / Linux:**
 
 ```bash
-git clone https://github.com/nikspire-wasib/bd-ecommerce-marketing-skills.git ~/.claude/skills/nik-bd-ecommerce
+git clone https://github.com/nikspire-wasib/bd-ecommerce-marketing-skills.git ~/.claude/skills/wasib-islam-nik
 ```
 
 তারপর নতুন একটা Claude Code সেশন খুলে স্বাভাবিকভাবে বলুন:
@@ -123,7 +123,7 @@ git clone https://github.com/nikspire-wasib/bd-ecommerce-marketing-skills.git ~/
 কাস্টমার লিখেছে "vai last price koto?" দাম ৯৯০, কমাতে পারব না। রিপ্লাই লিখে দাও।
 ```
 
-অথবা সরাসরি ডাকুন: `/nik-bd-ecommerce`
+অথবা সরাসরি ডাকুন: `/wasib-islam-nik`
 
 দোকানের তথ্য বারবার বলতে না চাইলে `shop-facts.example.md` কপি করে নাম দিন `shop-facts.md`, তারপর পূরণ করুন। ওই ফাইলটা Git-এ যায় না, আপনার কম্পিউটারেই থাকে।
 
@@ -135,7 +135,7 @@ git clone https://github.com/nikspire-wasib/bd-ecommerce-marketing-skills.git ~/
 
 এখানকার কোনো টেমপ্লেট বিক্রির গ্যারান্টি দেয় না। ভালো লেখা ভালো প্রোডাক্টকে সাহায্য করে, খারাপ প্রোডাক্টকে বাঁচায় না।
 
-## 💚 আপনিও যোগ করুন
+## ✨ আপনিও যোগ করুন
 
 আপনার কাজে লেগেছে এমন Hook, Inbox রিপ্লাই বা স্ক্রিপ্ট আছে? [এভাবে পাঠান](CONTRIBUTING.md)। কোডিং জানা লাগে না।
 
@@ -166,8 +166,10 @@ git clone https://github.com/nikspire-wasib/bd-ecommerce-marketing-skills.git ~/
 
 ## Credits & License
 
+<a href="https://github.com/nikspire-wasib"><img src="assets/nikspire-icon.png" alt="Nikspire" width="56"></a>
+
 Made by [**Wasib Islam Nik**](https://github.com/nikspire-wasib) 🇧🇩 for Bangladeshi sellers.
 
 The guides are original Bangla writing built on widely used marketing frameworks such as PAS and risk reversal. Open-source English skills by [borghei](https://github.com/borghei) and the Bengali skill from [clawic](https://clawic.com/skills/bengali) helped shape the ideas.
 
-[MIT License](LICENSE): use it, change it, share it, including for client work.
+[MIT License](LICENSE): use it, change it, share it, including for client work. The Nikspire name and logo are not part of the MIT license.
