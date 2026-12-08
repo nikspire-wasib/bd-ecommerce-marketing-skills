@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="কাস্টমার লিখলেন Price koto? এবার Seen না, Order আসুক। Nik's BD E-Commerce Marketing Skills" width="100%">
+  <img src="assets/nikspire-banner.png" alt="কাস্টমার লিখলেন Price koto? এবার Seen না, Order আসুক। Nik's BD E-Commerce Marketing Skills" width="100%">
 </p>
 
 <h1 align="center">Nik's BD E-Commerce Marketing Skills 🇧🇩</h1>
