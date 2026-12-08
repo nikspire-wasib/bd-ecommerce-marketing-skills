@@ -166,7 +166,7 @@ git clone https://github.com/nikspire-wasib/bd-ecommerce-marketing-skills.git ~/
 
 ## Credits & License
 
-<a href="https://github.com/nikspire-wasib"><img src="assets/nikspire-icon.png" alt="Nikspire" width="56"></a>
+<a href="https://nikspire-wasib.github.io/"><img src="assets/nikspire-icon.png" alt="Nikspire" width="56"></a>
 
 Made by [**Wasib Islam Nik**](https://github.com/nikspire-wasib) 🇧🇩 for Bangladeshi sellers.
 
@@ -183,11 +183,11 @@ The guides are original Bangla writing built on widely used marketing frameworks
 কোথাও আটকে গেলে, বা নিজের ব্যবসা নিয়ে কথা বলতে চাইলে নক দিন।<br>
 Stuck somewhere, or want to talk about your business? Get in touch.
 
-**Wasib Islam Nik** · [Nikspire](https://github.com/nikspire-wasib) · Dhaka, Bangladesh
+**Wasib Islam Nik** · [Nikspire](https://nikspire-wasib.github.io/) · Dhaka, Bangladesh
 
 | | |
 |---|---|
-| 🌐 Website | [rebrand.ly/wasibislam](https://rebrand.ly/wasibislam) |
+| 🌐 Website | [nikspire-wasib.github.io](https://nikspire-wasib.github.io/) |
 | 💼 LinkedIn | [linkedin.com/in/wasibislam](https://www.linkedin.com/in/wasibislam/) |
 | 🐙 GitHub | [@nikspire-wasib](https://github.com/nikspire-wasib) |
 | 🛠️ টুলকিট নিয়ে প্রশ্ন বা সমস্যা | [এখানে লিখুন / Open an issue](https://github.com/nikspire-wasib/bd-ecommerce-marketing-skills/issues/new) |
