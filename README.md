@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="#skills">স্কিলগুলো</a> · <a href="#use">কীভাবে ব্যবহার করবেন</a> · <a href="#claude-code">Claude Code</a> · <a href="#english">English</a>
+  <a href="#skills">স্কিলগুলো</a> · <a href="#use">কীভাবে ব্যবহার করবেন</a> · <a href="#claude-code">Claude Code</a> · <a href="#english">English</a> · <a href="#contact">যোগাযোগ</a>
 </p>
 
 ---
@@ -173,3 +173,23 @@ Made by [**Wasib Islam Nik**](https://github.com/nikspire-wasib) 🇧🇩 for Ba
 The guides are original Bangla writing built on widely used marketing frameworks such as PAS and risk reversal. Open-source English skills by [borghei](https://github.com/borghei) and the Bengali skill from [clawic](https://clawic.com/skills/bengali) helped shape the ideas.
 
 [MIT License](LICENSE): use it, change it, share it, including for client work. The Nikspire name and logo are not part of the MIT license.
+
+---
+
+<a id="contact"></a>
+
+## 📬 যোগাযোগ ও সাপোর্ট | Contact & Support
+
+কোথাও আটকে গেলে, বা নিজের ব্যবসা নিয়ে কথা বলতে চাইলে নক দিন।<br>
+Stuck somewhere, or want to talk about your business? Get in touch.
+
+**Wasib Islam Nik** · [Nikspire](https://github.com/nikspire-wasib) · Dhaka, Bangladesh
+
+| | |
+|---|---|
+| 🌐 Website | [rebrand.ly/wasibislam](https://rebrand.ly/wasibislam) |
+| 💼 LinkedIn | [linkedin.com/in/wasibislam](https://www.linkedin.com/in/wasibislam/) |
+| 🐙 GitHub | [@nikspire-wasib](https://github.com/nikspire-wasib) |
+| 🛠️ টুলকিট নিয়ে প্রশ্ন বা সমস্যা | [এখানে লিখুন / Open an issue](https://github.com/nikspire-wasib/bd-ecommerce-marketing-skills/issues/new) |
+
+<sub>Issue সবাই দেখতে পায়। ফোন নাম্বার, ঠিকানা বা কাস্টমারের তথ্য ওখানে লিখবেন না।</sub>
