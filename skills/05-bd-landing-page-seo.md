@@ -153,3 +153,7 @@ Inbox-এ বেশি আসা প্রশ্ন: [__]
 ```
 
 **পরের স্কিল:** [০৬ · মানুষের মতো বাংলা ও Hook ব্যাংক →](06-human-bangla-hooks.md)
+
+---
+
+<sub>বানিয়েছেন [Wasib Islam Nik](https://github.com/nikspire-wasib) · [পুরো টুলকিট](https://github.com/nikspire-wasib/bd-ecommerce-marketing-skills)</sub>

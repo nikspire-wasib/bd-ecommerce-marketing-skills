@@ -219,3 +219,7 @@ bKash/Nagad: [নাম্বার] ([Personal/Merchant])
 🔒 কাস্টমারের নাম্বার বা ঠিকানা AI-তে পেস্ট করবেন না।
 
 **পরের স্কিল:** [০৫ · ল্যান্ডিং পেজ ও SEO →](05-bd-landing-page-seo.md)
+
+---
+
+<sub>বানিয়েছেন [Wasib Islam Nik](https://github.com/nikspire-wasib) · [পুরো টুলকিট](https://github.com/nikspire-wasib/bd-ecommerce-marketing-skills)</sub>

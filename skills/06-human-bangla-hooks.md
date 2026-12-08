@@ -137,3 +137,7 @@
 ```
 
 [← সব স্কিল দেখুন](../README.md#skills)
+
+---
+
+<sub>বানিয়েছেন [Wasib Islam Nik](https://github.com/nikspire-wasib) · [পুরো টুলকিট](https://github.com/nikspire-wasib/bd-ecommerce-marketing-skills)</sub>

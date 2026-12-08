@@ -120,3 +120,7 @@ CTA: [Inbox / Website]
 ```
 
 **পরের স্কিল:** [০৪ · ইনবক্স ক্লোজিং →](04-inbox-whatsapp-closing.md)
+
+---
+
+<sub>বানিয়েছেন [Wasib Islam Nik](https://github.com/nikspire-wasib) · [পুরো টুলকিট](https://github.com/nikspire-wasib/bd-ecommerce-marketing-skills)</sub>

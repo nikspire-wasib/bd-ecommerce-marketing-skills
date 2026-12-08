@@ -258,3 +258,7 @@ CTA: [Inbox / WhatsApp / Website]
 ```
 
 **পরের স্কিল:** [০৩ · রিলস স্ক্রিপ্ট →](03-ugc-reels-tiktok-scripts.md)
+
+---
+
+<sub>বানিয়েছেন [Wasib Islam Nik](https://github.com/nikspire-wasib) · [পুরো টুলকিট](https://github.com/nikspire-wasib/bd-ecommerce-marketing-skills)</sub>

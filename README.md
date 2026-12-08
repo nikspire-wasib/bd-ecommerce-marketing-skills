@@ -1,12 +1,13 @@
 <p align="center">
-  <img src="assets/banner.png" alt="কাস্টমার লিখলেন Price koto? এবার Seen না, Order আসুক। BD E-Commerce Marketing Skills" width="100%">
+  <img src="assets/banner.png" alt="কাস্টমার লিখলেন Price koto? এবার Seen না, Order আসুক। Nik's BD E-Commerce Marketing Skills" width="100%">
 </p>
 
-<h1 align="center">BD E-Commerce Marketing Skills 🇧🇩</h1>
+<h1 align="center">Nik's BD E-Commerce Marketing Skills 🇧🇩</h1>
 
 <p align="center">
   <b>বাংলাদেশি অনলাইন সেলারদের জন্য ফ্রি বাংলা কপিরাইটিং, Hook, ভিডিও স্ক্রিপ্ট আর Inbox রিপ্লাই।</b><br>
-  Free, open-source Bangla marketing skills for Claude, ChatGPT and any other AI.
+  Free, open-source Bangla marketing skills for Claude, ChatGPT and any other AI.<br>
+  <sub>বানিয়েছেন <a href="https://github.com/nikspire-wasib">Wasib Islam Nik</a></sub>
 </p>
 
 <p align="center">
@@ -107,13 +108,13 @@ AI-কে বললেন, "আমার পারফিউমের জন্�
 **Windows (PowerShell):**
 
 ```powershell
-git clone https://github.com/nikspire-wasib/bd-ecommerce-marketing-skills.git "$HOME\.claude\skills\bd-ecommerce-marketing-skills"
+git clone https://github.com/nikspire-wasib/bd-ecommerce-marketing-skills.git "$HOME\.claude\skills\nik-bd-ecommerce"
 ```
 
 **Mac / Linux:**
 
 ```bash
-git clone https://github.com/nikspire-wasib/bd-ecommerce-marketing-skills.git ~/.claude/skills/bd-ecommerce-marketing-skills
+git clone https://github.com/nikspire-wasib/bd-ecommerce-marketing-skills.git ~/.claude/skills/nik-bd-ecommerce
 ```
 
 তারপর নতুন একটা Claude Code সেশন খুলে স্বাভাবিকভাবে বলুন:
@@ -122,7 +123,7 @@ git clone https://github.com/nikspire-wasib/bd-ecommerce-marketing-skills.git ~/
 কাস্টমার লিখেছে "vai last price koto?" দাম ৯৯০, কমাতে পারব না। রিপ্লাই লিখে দাও।
 ```
 
-অথবা সরাসরি ডাকুন: `/bd-ecommerce-marketing-skills`
+অথবা সরাসরি ডাকুন: `/nik-bd-ecommerce`
 
 দোকানের তথ্য বারবার বলতে না চাইলে `shop-facts.example.md` কপি করে নাম দিন `shop-facts.md`, তারপর পূরণ করুন। ওই ফাইলটা Git-এ যায় না, আপনার কম্পিউটারেই থাকে।
 
@@ -146,7 +147,7 @@ git clone https://github.com/nikspire-wasib/bd-ecommerce-marketing-skills.git ~/
 
 ## English
 
-**BD E-Commerce Marketing Skills** is a free toolkit for Bangladeshi online sellers, F-commerce page owners, freelancers and marketers. It turns proven direct-response methods into short, practical guides in natural Bangla, built around how people in Bangladesh actually buy: Cash on Delivery, Inbox bargaining, separate delivery charges for Dhaka and outside, and a healthy fear of being scammed.
+**Nik's BD E-Commerce Marketing Skills** is a free toolkit for Bangladeshi online sellers, F-commerce page owners, freelancers and marketers. It turns proven direct-response methods into short, practical guides in natural Bangla, built around how people in Bangladesh actually buy: Cash on Delivery, Inbox bargaining, separate delivery charges for Dhaka and outside, and a healthy fear of being scammed.
 
 | # | Skill | What's inside |
 |---|---|---|

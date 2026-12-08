@@ -1,10 +1,12 @@
 ---
-name: bd-ecommerce-marketing-skills
+name: nik-bd-ecommerce
 description: Write natural Bangla (or Banglish) sales content for Bangladeshi e-commerce and F-commerce sellers. Use for Facebook/Instagram ad copy and captions, Bangla hooks, Reels/TikTok/UGC scripts, Inbox and WhatsApp replies ("price koto", "দাম কত"), COD order confirmation, trust lines, combo/Eid offers, Bangla product descriptions, landing page copy, or making robotic Bangla sound human. Not for ad account setup, targeting, budgets or bidding.
 license: MIT
+metadata:
+  author: Wasib Islam Nik
 ---
 
-# BD E-Commerce Marketing Skills
+# Nik's BD E-Commerce Marketing Skills
 
 Write copy that a real Bangladeshi shop owner would send, and that a careful buyer would trust.
 

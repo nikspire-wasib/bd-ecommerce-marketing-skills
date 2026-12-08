@@ -100,3 +100,7 @@
 ```
 
 **পরের স্কিল:** [০২ · অ্যাড কপিরাইটিং →](02-meta-ads-copywriting-bd.md)
+
+---
+
+<sub>বানিয়েছেন [Wasib Islam Nik](https://github.com/nikspire-wasib) · [পুরো টুলকিট](https://github.com/nikspire-wasib/bd-ecommerce-marketing-skills)</sub>
