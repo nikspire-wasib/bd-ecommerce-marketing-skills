@@ -12,7 +12,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-006A4E" alt="MIT License"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-F42A41" alt="PRs welcome"></a>
-  <img src="https://img.shields.io/badge/ভাষা-বাংলা-006A4E" alt="Language: Bangla">
+  <img src="https://img.shields.io/badge/language-Bangla-006A4E" alt="Language: Bangla">
   <a href="SKILL.md"><img src="https://img.shields.io/badge/Claude_Code-skill-D97757" alt="Claude Code skill"></a>
 </p>
 
